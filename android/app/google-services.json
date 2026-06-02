@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "259683525447",
+    "project_id": "adoolbuild",
+    "storage_bucket": "adoolbuild.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259683525447:android:de9ba2d043c6906c766262",
+        "android_client_info": {
+          "package_name": "com.example.adool_build"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcnZ-2VMhvg-ep5sxeQveGBNwTWELfqtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259683525447:android:7e414df3b55d66b5766262",
+        "android_client_info": {
+          "package_name": "com.it.adoolbuild"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcnZ-2VMhvg-ep5sxeQveGBNwTWELfqtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
